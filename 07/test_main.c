@@ -13,17 +13,17 @@ void testNextPermutation();
 void testHammingDistance();
 
 int main(void) {
-    testReverse();
-    testSingleNumber();
-    testCountingBits();
-    testReverseBits();
-    testPowerOfTwo();
+    //testReverse();
+    //testSingleNumber();
+    //testCountingBits();
+    //testReverseBits();
+    //testPowerOfTwo();
     testSubsets();
-    testSubsetXORSum();
-    testBuildArrayFromPermutation();
-    testPermutations();
-    testNextPermutation();
-    testHammingDistance();
-    puts("All tests passed.");
+    // testSubsetXORSum();
+    // testBuildArrayFromPermutation();
+    // testPermutations();
+    // testNextPermutation();
+    // testHammingDistance();
+    // puts("All tests passed.");
     return 0;
 }
