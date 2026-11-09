@@ -1,9 +1,33 @@
 #include <stdio.h>
 #include <assert.h>
 
+int check(int* piles, int pilesSize, int h, int k)
+{
+    int count = 0;
+    for (int i = 0; i < pilesSize; i++)
+    {
+        count += piles[i] / k;
+        count += (piles[i] % k) ? 1 : 0;
+    }
+    
+    return (count <= h) ? 1 : 0;
+}
 int minEatingSpeed(int* piles, int pilesSize, int h) {
-    //TODO
-    return 0;
+    
+    int left = 1;
+    int right = 100000;
+    while (left < right - 1)
+    {
+        int middle = left + (right - left) / 2;
+        if (check(piles, pilesSize, h, middle))
+        {
+            left = middle;
+        }
+        else {
+            right = middle;
+        }
+    }
+    return right;
 }
 
 void testKokoEatingBananas(void) {
