@@ -1,6 +1,6 @@
 #include <stdio.h>
 
-int* successfulPairs(int* spells, int spellsSize, int* potions, int potionsSize, long long success, int* returnSize) {
+static int* successfulPairs(int* spells, int spellsSize, int* potions, int potionsSize, long long success, int* returnSize) {
     //TODO
     //can use qsort from stdlib
 }

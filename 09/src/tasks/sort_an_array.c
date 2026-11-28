@@ -1,6 +1,6 @@
 #include <stdio.h>
 
-int* sortArray(int* nums, int numsSize, int* returnSize) {
+static int* sortArray(int* nums, int numsSize, int* returnSize) {
     //TODO
 }
 

@@ -1,6 +1,6 @@
 #include <stdio.h>
 
-char* largestNumber(int* nums, int numsSize) {
+static char* largestNumber(int* nums, int numsSize) {
     //TODO
     //can use qsort from stdlib
 }

@@ -1,7 +1,7 @@
 #include <stdbool.h>
 #include <stdio.h>
 
-bool canMakeArithmeticProgression(int* arr, int arrSize) {
+static bool canMakeArithmeticProgression(int* arr, int arrSize) {
     //TODO
     //can use qsort from stdlib
 }
